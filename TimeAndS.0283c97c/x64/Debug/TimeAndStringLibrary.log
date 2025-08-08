@@ -1,0 +1,23 @@
+﻿  TimeAndStringLibrary.cpp
+C:\Users\sama  pos\Downloads\TimeAndStringLibrary\clsString.h(102,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'TimeAndStringLibrary.cpp')
+  
+C:\Users\sama  pos\Downloads\TimeAndStringLibrary\clsString.h(153,21): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'TimeAndStringLibrary.cpp')
+  
+C:\Users\sama  pos\Downloads\TimeAndStringLibrary\clsString.h(200,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'TimeAndStringLibrary.cpp')
+  
+C:\Users\sama  pos\Downloads\TimeAndStringLibrary\clsString.h(204,30): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'TimeAndStringLibrary.cpp')
+  
+C:\Users\sama  pos\Downloads\TimeAndStringLibrary\clsString.h(214,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'TimeAndStringLibrary.cpp')
+  
+C:\Users\sama  pos\Downloads\TimeAndStringLibrary\clsString.h(239,35): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'TimeAndStringLibrary.cpp')
+  
+C:\Users\sama  pos\Downloads\TimeAndStringLibrary\clsString.h(267,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'TimeAndStringLibrary.cpp')
+  
+  TimeAndStringLibrary.vcxproj -> C:\Users\sama  pos\Downloads\TimeAndStringLibrary\x64\Debug\TimeAndStringLibrary.exe
